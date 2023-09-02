@@ -1,5 +1,5 @@
 # CS3230 Information Management Project Fall 2023
-## by [Corey Williams](cwill124@my.westga.edu) and [Steven Kight](sk00039@my.westga.edu)
+## by [Corey Williams](mailto:cwill124@my.westga.edu) and [Steven Kight](mailto:sk00039@my.westga.edu)
 
 ## Objectives
 &ensp; The purpose of this project is to apply the knowledge we learn in Information Management ([CS3230](https://courses.cs.westga.edu/course/view.php?id=1049#section-0) at [UWG](https://www.westga.edu/)) to the design and implementation of a database-driven application. Through this project, we should gain familiarity with:
