@@ -1,6 +1,6 @@
 # PDF
 * PDF
-   * LINK HERE
+   * Coming soon
 
 # Other documentation
 * Google sheet version (Temp)
