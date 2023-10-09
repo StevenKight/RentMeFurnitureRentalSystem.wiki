@@ -5,7 +5,8 @@ The relational schema diagram of the database for RentMeFurnitureRentalSystem.
 
 
 ## Only Diagram
-[iteration2DB-Diagram-StevenKight-CoreyWilliams.pdf](https://github.com/StevenKight/RentMeFurnitureRentalSystem/files/12707511/iteration2DB-StevenKnight-CoreyWilliams.pdf)
+[iteration2DB-Diagram-StevenKight-CoreyWilliams.pdf](https://github.com/StevenKight/RentMeFurnitureRentalSystem/files/12850594/iterationOneDB.pdf)
+
 
 ## Only Write-out
 [iteration2DB-WriteOut-StevenKight-CoreyWilliams.pdf](https://github.com/StevenKight/RentMeFurnitureRentalSystem/files/12709964/iteration2DB-WriteOut-StevenKnight-CoreyWilliams.pdf.pdf)
