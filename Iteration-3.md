@@ -1,6 +1,6 @@
-Estimated/actual hours
+# Estimated/actual hours
 
-Corey 
+## Corey 
 
 Add furniture 
 * estimated 2
@@ -14,7 +14,7 @@ Search customer
 * estimated 2
 * actual 1 1/2 
 
-Steven
+## Steven
 
 Rent furniture to customer
 * estimated 4
