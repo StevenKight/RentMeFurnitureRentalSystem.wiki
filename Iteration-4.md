@@ -1,8 +1,8 @@
-TimeSpent in hours 
+# Estimated/actual hours
 
-prediction actual
+prediction,actual
 
-Corey 
+## Corey 
 
 -hashing password 1hr, 1hr
 -creating admin SQL query table 3hr, 2hr
