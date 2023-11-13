@@ -1,15 +1,23 @@
 # Estimated/actual hours
 
-## Format
-* item - prediction, actual
-
 ## Corey 
+Hashing password
+* estimated 1hr
+* actual 1hr
 
-* hashing password - 1hr, 1hr
-* creating admin SQL query table - 3hr, 2hr
-* creating changing password - 2hr, 1 1/2 hr
+Creating admin SQL query table
+* estimated 3hr
+* actual 2hr
+
+Creating changing password
+* estimated 2hr
+* actual 1 1/2hr
 
 ## Steven
+Fix iteration 3
+* estimated 1hr
+* actual 2hr
 
-* Fix iteration 3 - 1hr, 2hr
-* Returns system - 3hr, 4hr
+Returns system
+* estimated 3hr
+* actual 4hr
